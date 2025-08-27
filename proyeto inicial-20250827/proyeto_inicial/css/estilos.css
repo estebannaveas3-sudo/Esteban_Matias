@@ -1,0 +1,32 @@
+    /** Esto es un comentario **/
+    h1{
+    color: mediumslateblue; /** Color fuente **/
+    font-size: 50px; /** Tamaño fuente **/
+    text-decoration: underline; /** Agrega estilo de subrayado **/
+    }
+
+    body{
+    background-color: bisque; /** Cambia color de fondo **/
+    }
+
+    h2{
+    color: darkred;
+    }
+
+    p strong{
+    font-size: 30px;
+    }
+
+    .bold{
+    font-size: 50px;
+    }
+    
+    .parrafo_1{
+    margin: 30px;
+    border-style: solid;
+    padding: 140px;
+    background-image: url('https://png.pngtree.com/thumb_back/fh260/background/20241015/pngtree-abstract-watercolor-background-with-pastel-colors-like-light-blue-and-pink-image_16394760.jpg');
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+    }
